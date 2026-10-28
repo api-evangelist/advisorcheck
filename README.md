@@ -66,6 +66,99 @@
 
 AdvisorCheck is a consumer-first platform for researching, comparing and continuously monitoring US financial advisors and the firms they work for. It compiles verified public regulatory data — FINRA BrokerCheck, the SEC's Investment Adviser Public Disclosure (IAPD) system, court records and six industry certification bodies — into profiles covering roughly 380,000 investment adviser representatives and 620,000 registered representatives. A free tier covers search and basic advisor monitoring; the paid AdvisorCheck Premium membership adds Advanced Monitoring with firm-stability insights (AUM changes, advisor headcount and retention, client acquisition trends, leadership and ownership changes, new firm disclosures). AdvisorCheck was founded in 2019, is headquartered in Englewood Cliffs, New Jersey with an office in Los Angeles, and raised a $1.8M seed round in June 2023. The company operates an application API at api.advisorcheck.com but publishes no public developer program, API reference or machine-readable contract.
 
-- Website: https://www.advisorcheck.com/
-- Help center: https://help.advisorcheck.com/
-- Application API host (no published contract): https://api.advisorcheck.com
+**Areas:** Company · Financial Services · Fintech · Regulatory Data · Background Checks · Investor Protection · Financial Advisors · Wealth Management · Consumer Finance · Compliance
+
+## AdvisorCheck on APIs.io
+
+Everything profiled for AdvisorCheck is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/advisorcheck/](https://apis.io/providers/advisorcheck/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AdvisorCheck Platform API](https://apis.io/apis/advisorcheck/advisorcheck-platform-api/) — The first-party HTTP API behind the AdvisorCheck consumer web application, served from an AWS API Gateway custom domain at api.advisorcheck.com. It is an…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Advisorcheck Domain Security](https://apis.io/security/advisorcheck/advisorcheck-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Advisorcheck Plans Pricing](https://apis.io/plans/advisorcheck/advisorcheck-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Advisorcheck Rate Limits](https://apis.io/rate-limits/advisorcheck/advisorcheck-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.advisorcheck.com/)
+- [Getting started](https://help.advisorcheck.com/en/collections/7-getting-started-with-advisorchceck)
+- [Pricing](https://help.advisorcheck.com/en/articles/53-what-is-advisorcheck-premium)
+- [Support](https://help.advisorcheck.com/)
+- [Blog](https://www.advisorcheck.com/blog/what-does-a-financial-advisor-do)
+- [Terms of service](https://www.advisorcheck.com/terms-of-use)
+- [Privacy policy](https://www.advisorcheck.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 21.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 42.1 |
+
+**Agent readiness 2.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/advisorcheck/](https://apis.io/providers/advisorcheck/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AdvisorCheck: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/advisorcheck/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
